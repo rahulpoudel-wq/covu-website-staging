@@ -1,13 +1,14 @@
 /* COVU GLOBAL NAV STYLES — single source of truth, self-contained.
    New "Product · The Stack" design (covu-navbar). Loaded on every page.
    Links live in partials/nav.html and point to built pages. */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800&display=swap');
 :root{--white:#FFFFFF;--border:#E4E8F1;--border2:#E7EBF5;--navy:#1C2945;--navy-deep:#11426B;--yellow:#FFB703;--yellow-dark:#E0A100;--surface:#F1F3F9;--muted:#667085;--body:#5d6886;--success:#07D976;--dark-body:#5d6886;--shadow-nav:0 10px 34px rgba(18,26,43,.10);--shadow-lift:0 24px 60px rgba(18,26,43,.16);--shadow-soft:0 4px 14px rgba(18,26,43,.06);}
 /* ===== Nav bar ===== */
 .navbar{position:sticky;top:18px;z-index:60;padding:0 24px;margin-top:22px}
 .nav{max-width:1380px;margin:0 auto;background:var(--white);border:1px solid var(--border);
   border-radius:44px;box-shadow:var(--shadow-nav);height:74px;padding:0 14px 0 30px;
   display:flex;align-items:center;justify-content:space-between;position:relative}
-.brand{font-family:"Nunito";font-weight:800;font-size:27px;letter-spacing:2px;color:var(--navy)}
+.brand{font-family:"Nunito","Nunito Sans",sans-serif;font-weight:800;font-size:27px;letter-spacing:2px;color:var(--navy)}
 .navlinks{display:flex;align-items:center;gap:6px}
 .navitem{position:static}
 .navitem>button{display:inline-flex;align-items:center;gap:8px;background:none;border:none;cursor:pointer;
